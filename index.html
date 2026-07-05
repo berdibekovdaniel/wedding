@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adil & Elena — Үйлөнүү чакыруу</title>
+
+<meta name="description" content="Сиздерди Адил менен Еленанын үйлөнүү үлпөт тоюна чын жүрөктөн чакырабыз!">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Adil & Elena — Үйлөнүү үлпөт тою">
+<meta property="og:description" content="Сиздерди биздин кубанычтуу күнүбүзгө күбө болуп, ак батаңызды берип кетүүгө чакырабыз!">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://berdibekovdaniel.github.io/wedding/">
+<meta property="og:image" content="https://berdibekovdaniel.github.io/wedding/preview.png">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adil & Elena — Үйлөнүү үлпөт тою">
+<meta name="twitter:description" content="Сиздерди биздин үлпөт тоюбузга чакырабыз!">
+<meta name="twitter:image" content="https://berdibekovdaniel.github.io/wedding/preview.png">
+
+<link rel="icon" href="favicon.jpg">
+<meta name="theme-color" content="#d9c5b2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+    <!-- Falling Petals Canvas -->
+    <canvas id="petalsCanvas" class="petals-canvas"></canvas>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-pattern"></div>
+        <div class="hero-content">
+            <div class="ornament-top">
+                <svg viewBox="0 0 200 40" class="ornament-svg">
+                    <path d="M0,20 Q50,0 100,20 Q150,40 200,20" stroke="currentColor" fill="none" stroke-width="1.5"/>
+                    <circle cx="20" cy="20" r="3" fill="currentColor"/>
+                    <circle cx="100" cy="20" r="4" fill="currentColor"/>
+                    <circle cx="180" cy="20" r="3" fill="currentColor"/>
+                </svg>
+            </div>
+            <p class="hero-subtitle">Үйлөнүү тойго чакыруу</p>
+            <h1 class="hero-title">
+                <span class="name-glow">Adil</span>
+                <span class="ampersand">&</span>
+                <span class="name-glow">Elena</span>
+            </h1>
+            <div class="hero-date">
+                <span class="date-number">01</span>
+                <span class="date-divider">•</span>
+                <span class="date-number">08</span>
+                <span class="date-divider">•</span>
+                <span class="date-number">2026</span>
+            </div>
+            <p class="hero-venue">Каракол, Кыргызстан</p>
+            <div class="ornament-bottom">
+                <svg viewBox="0 0 200 40" class="ornament-svg">
+                    <path d="M0,20 Q50,40 100,20 Q150,0 200,20" stroke="currentColor" fill="none" stroke-width="1.5"/>
+                    <circle cx="20" cy="20" r="3" fill="currentColor"/>
+                    <circle cx="100" cy="20" r="4" fill="currentColor"/>
+                    <circle cx="180" cy="20" r="3" fill="currentColor"/>
+                </svg>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-arrow"></span>
+        </div>
+    </header>
+
+    <!-- Invitation Text Section -->
+    <section class="invitation-section">
+        <div class="container">
+            <div class="section-header">
+                <svg class="section-ornament" viewBox="0 0 100 20">
+                    <path d="M0,10 Q25,0 50,10 Q75,20 100,10" stroke="currentColor" fill="none" stroke-width="1"/>
+                </svg>
+                <h2>Чакыруу</h2>
+                <svg class="section-ornament" viewBox="0 0 100 20">
+                    <path d="M0,10 Q25,20 50,10 Q75,0 100,10" stroke="currentColor" fill="none" stroke-width="1"/>
+                </svg>
+            </div>
+            <div class="invitation-content">
+                <div class="invitation-verse">
+                    <p>Жүрөгүбүз жакшылыкты ыроолоп,</p>
+                    <p>Бактыбызды бажырайган гүл ороп,</p>
+                    <p>Балдарыбыз бойго жетип той берип,</p>
+                    <p>Турган кезде болуңуздар сый конок!</p>
+                </div>
+                <div class="invitation-divider">
+                    <svg viewBox="0 0 100 20" class="ornament-svg">
+                        <path d="M0,10 Q25,0 50,10 Q75,20 100,10" stroke="currentColor" fill="none" stroke-width="1"/>
+                    </svg>
+                </div>
+                <div class="invitation-body">
+                    <p class="invitation-greeting">Урматтуу, кадырлуу коноктор!</p>
+                    <p>Жүрөгүбүздө чоң кубаныч сезими менен сиздерди балдарыбыз Адил менен Еленанын үйлөнүү үлпөт тоюна арналган салтанаттуу ак дасторконубузга чакырабыз. Келиңиздер, жаштардын бактылуу күнүнө күбө болуп, ак баталарыңызды берип, кубанычыбызды биз менен тең бөлүшүп, кадырлуу коногубуз болуп кетишиңиздерди терең урматтоо менен күтөбүз.</p>
+                    <p class="invitation-greeting">Той ээлери Жаныбек жана Бактыгүл!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Section -->
+    <section class="details-section">
+        <div class="container">
+            <div class="section-header">
+                <svg class="section-ornament" viewBox="0 0 100 20">
+                    <path d="M0,10 Q25,0 50,10 Q75,20 100,10" stroke="currentColor" fill="none" stroke-width="1"/>
+                </svg>
+                <h2>Иш-чаранын чоо-жайы</h2>
+                <svg class="section-ornament" viewBox="0 0 100 20">
+                    <path d="M0,10 Q25,20 50,10 Q75,0 100,10" stroke="currentColor" fill="none" stroke-width="1"/>
+                </svg>
+            </div>
+            <div class="details-grid">
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>Күнү жана убактысы</h3>
+                    <p class="detail-text">2026-жылдын 1-августу</p>
+                    <p class="detail-subtext">16:00 да башталат</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h3>Өткөрүү жери</h3>
+                    <p class="detail-text">«Алтын-Кол» рестораны</p>
+                    <p class="detail-subtext">Каракол ш., Абдрахманов көчөсү 129а</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3>Кийим коду</h3>
+                    <p class="detail-text">Кечки кийим</p>
+                    <p class="detail-subtext">Жакшы маанай</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-header">
+                <svg class="section-ornament" viewBox="0 0 100 20">
+                    <path d="M0,10 Q25,0 50,10 Q75,20 100,10" stroke="currentColor" fill="none" stroke-width="1"/>
+                </svg>
+                <h2>Жол көрсөткүч</h2>
+                <svg class="section-ornament" viewBox="0 0 100 20">
+                    <path d="M0,10 Q25,20 50,10 Q75,0 100,10" stroke="currentColor" fill="none" stroke-width="1"/>
+                </svg>
+            </div>
+            <div class="map-wrapper">
+                <a href="https://go.2gis.com/fu0Fo" target="_blank" class="map-link-card">
+                    <div class="map-link-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <div class="map-link-text">
+                        <span class="map-link-title">«Алтын-Кол» рестораны</span>
+                        <span class="map-link-address">Каракол ш., Абдрахманов көчөсү 129а</span>
+                    </div>
+                    <div class="map-link-arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </div>
+                </a>
+                <p class="map-hint">Картаны ачуу үчүн баскычты басыңыз</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section">
+        <div class="container">
+            <h2>Үйлөнүүбүзгө чейин калды</h2>
+            <div class="countdown-grid">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Күн</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Саат</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Мүнөт</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Секунд</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-ornament">
+                <svg viewBox="0 0 200 30" class="ornament-svg">
+                    <path d="M0,15 Q50,0 100,15 Q150,30 200,15" stroke="currentColor" fill="none" stroke-width="1"/>
+                </svg>
+            </div>
+            <p class="footer-names">Adil & Elena</p>
+            <p class="footer-date">01.08.2026</p>
+            <p class="footer-thanks">Сүйүү жана ыраазычылык менен</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

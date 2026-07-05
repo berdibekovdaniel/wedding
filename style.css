@@ -1,0 +1,740 @@
+/* ==========================================
+   Kyrgyz Wedding Invitation - Styles
+   ========================================== */
+
+/* Reset & Base */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #8B7355;
+    --primary-light: #A68B6B;
+    --primary-dark: #6B5A45;
+    --gold: #C9A96E;
+    --gold-light: #D4BA8A;
+    --cream: #FDF8F0;
+    --cream-dark: #F5EDE0;
+    --text: #3C2E1E;
+    --text-light: #6B5A45;
+    --white: #FFFFFF;
+    --shadow: rgba(60, 46, 30, 0.08);
+    --shadow-strong: rgba(60, 46, 30, 0.15);
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ==========================================
+   Hero Section
+   ========================================== */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+    overflow: hidden;
+}
+
+.hero-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%233C2E1E' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.hero-content {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    padding: 40px 20px;
+}
+
+.ornament-top,
+.ornament-bottom {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.ornament-svg {
+    width: 200px;
+    height: 40px;
+    color: var(--gold);
+}
+
+.hero-subtitle {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 300;
+    font-size: 1rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--primary-light);
+    margin-bottom: 16px;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    font-weight: 400;
+    color: var(--text);
+    margin-bottom: 8px;
+    line-height: 1.1;
+}
+
+.ampersand {
+    font-style: italic;
+    color: var(--gold);
+    font-weight: 400;
+}
+
+.hero-date {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.date-number {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 600;
+    color: var(--primary);
+    letter-spacing: 2px;
+}
+
+.date-divider {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+}
+
+.hero-venue {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 300;
+    font-size: 1.1rem;
+    color: var(--text-light);
+    letter-spacing: 2px;
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: bounce 2s infinite;
+}
+
+.scroll-arrow {
+    display: block;
+    width: 24px;
+    height: 24px;
+    border-right: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+    transform: rotate(45deg);
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    40% {
+        transform: translateX(-50%) translateY(-12px);
+    }
+    60% {
+        transform: translateX(-50%) translateY(-6px);
+    }
+}
+
+/* ==========================================
+   Section Header
+   ========================================== */
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 48px;
+}
+
+.section-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 600;
+    color: var(--text);
+    text-align: center;
+    white-space: nowrap;
+}
+
+.section-ornament {
+    width: 80px;
+    height: 20px;
+    color: var(--gold);
+    flex-shrink: 0;
+}
+
+/* ==========================================
+   Invitation Section
+   ========================================== */
+
+.invitation-section {
+    padding: 100px 0;
+    background: linear-gradient(180deg, var(--cream) 0%, var(--white) 100%);
+}
+
+.invitation-content {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.invitation-verse {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.1rem, 3vw, 1.4rem);
+    font-style: italic;
+    color: var(--primary);
+    line-height: 2;
+    margin-bottom: 32px;
+}
+
+.invitation-verse p {
+    margin-bottom: 4px;
+}
+
+.invitation-divider {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+.invitation-divider .ornament-svg {
+    width: 100px;
+    height: 20px;
+    color: var(--gold);
+}
+
+.invitation-body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(1rem, 2.5vw, 1.15rem);
+    line-height: 1.9;
+    color: var(--text);
+}
+
+.invitation-greeting {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.2rem, 3vw, 1.5rem);
+    font-weight: 600;
+    color: var(--primary-dark);
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   Details Section
+   ========================================== */
+
+.details-section {
+    padding: 100px 0;
+    background: var(--white);
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.detail-card {
+    text-align: center;
+    padding: 40px 24px;
+    background: var(--cream);
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(201, 169, 110, 0.15);
+}
+
+.detail-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px var(--shadow);
+}
+
+.detail-icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 20px;
+    color: var(--gold);
+}
+
+.detail-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.detail-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 12px;
+}
+
+.detail-text {
+    font-size: 1.1rem;
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.detail-subtext {
+    font-size: 0.95rem;
+    color: var(--text-light);
+    font-weight: 300;
+}
+
+/* ==========================================
+   Countdown Section
+   ========================================== */
+
+.countdown-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.countdown-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23FFFFFF' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.countdown-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    font-weight: 400;
+    color: var(--white);
+    text-align: center;
+    margin-bottom: 48px;
+    position: relative;
+    z-index: 1;
+    opacity: 0.95;
+}
+
+.countdown-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.countdown-item {
+    text-align: center;
+    padding: 24px 12px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.countdown-number {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 3.5rem);
+    font-weight: 700;
+    color: var(--gold-light);
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.countdown-label {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.7);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ==========================================
+   Footer
+   ========================================== */
+
+.footer {
+    padding: 60px 0 40px;
+    background: var(--text);
+    text-align: center;
+    position: relative;
+}
+
+.footer-ornament {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.footer-ornament .ornament-svg {
+    width: 180px;
+    height: 30px;
+    color: var(--gold);
+    opacity: 0.6;
+}
+
+.footer-names {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--gold-light);
+    margin-bottom: 8px;
+}
+
+.footer-date {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: var(--primary-light);
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.footer-thanks {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 1px;
+}
+
+/* ==========================================
+   Scroll Animations
+   ========================================== */
+
+.fade-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================================
+   Falling Petals Canvas
+   ========================================== */
+
+.petals-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+/* ==========================================
+   Name Glow Effect
+   ========================================== */
+
+.name-glow {
+    display: inline-block;
+    position: relative;
+    animation: nameGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes nameGlow {
+    0% {
+        text-shadow: 0 0 10px rgba(201, 169, 110, 0.3),
+                     0 0 20px rgba(201, 169, 110, 0.2),
+                     0 0 30px rgba(201, 169, 110, 0.1);
+    }
+    100% {
+        text-shadow: 0 0 15px rgba(201, 169, 110, 0.6),
+                     0 0 30px rgba(201, 169, 110, 0.4),
+                     0 0 45px rgba(201, 169, 110, 0.2),
+                     0 0 60px rgba(201, 169, 110, 0.1);
+    }
+}
+
+/* ==========================================
+   Map Section
+   ========================================== */
+
+.map-section {
+    padding: 100px 0;
+    background: var(--white);
+}
+
+.map-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.map-link-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 28px 32px;
+    background: linear-gradient(135deg, var(--cream) 0%, var(--white) 100%);
+    border: 1px solid rgba(201, 169, 110, 0.2);
+    border-radius: 16px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    box-shadow: 0 4px 20px var(--shadow);
+}
+
+.map-link-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px var(--shadow-strong);
+    border-color: rgba(201, 169, 110, 0.4);
+}
+
+.map-link-icon {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    color: var(--gold);
+    background: rgba(201, 169, 110, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.map-link-card:hover .map-link-icon {
+    background: rgba(201, 169, 110, 0.2);
+    transform: scale(1.05);
+}
+
+.map-link-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.map-link-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.map-link-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.map-link-address {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.95rem;
+    color: var(--text-light);
+    font-weight: 300;
+}
+
+.map-link-arrow {
+    width: 32px;
+    height: 32px;
+    color: var(--gold);
+    flex-shrink: 0;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.map-link-card:hover .map-link-arrow {
+    transform: translate(4px, -4px);
+    color: var(--primary);
+}
+
+.map-link-arrow svg {
+    width: 100%;
+    height: 100%;
+}
+
+.map-hint {
+    text-align: center;
+    margin-top: 16px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.85rem;
+    color: var(--text-light);
+    opacity: 0.7;
+}
+
+.dg-widget-link {
+    display: none;
+}
+
+/* ==========================================
+   Enhanced Scroll Animations
+   ========================================== */
+
+.fade-section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                transform 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.fade-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered animation for child elements */
+.detail-card {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease 0.1s,
+                transform 0.7s ease 0.1s,
+                box-shadow 0.3s ease;
+}
+
+.details-section.visible .detail-card:nth-child(1) { transition-delay: 0.1s; }
+.details-section.visible .detail-card:nth-child(2) { transition-delay: 0.25s; }
+.details-section.visible .detail-card:nth-child(3) { transition-delay: 0.4s; }
+
+.details-section.visible .detail-card {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.countdown-item {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+    transition: opacity 0.6s ease,
+                transform 0.6s ease;
+}
+
+.countdown-section.visible .countdown-item:nth-child(1) { transition-delay: 0.1s; }
+.countdown-section.visible .countdown-item:nth-child(2) { transition-delay: 0.2s; }
+.countdown-section.visible .countdown-item:nth-child(3) { transition-delay: 0.3s; }
+.countdown-section.visible .countdown-item:nth-child(4) { transition-delay: 0.4s; }
+
+.countdown-section.visible .countdown-item {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.invitation-verse p {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.invitation-section.visible .invitation-verse p:nth-child(1) { transition-delay: 0.1s; }
+.invitation-section.visible .invitation-verse p:nth-child(2) { transition-delay: 0.25s; }
+.invitation-section.visible .invitation-verse p:nth-child(3) { transition-delay: 0.4s; }
+.invitation-section.visible .invitation-verse p:nth-child(4) { transition-delay: 0.55s; }
+
+.invitation-section.visible .invitation-verse p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.invitation-divider,
+.invitation-greeting,
+.invitation-body p {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.invitation-section.visible .invitation-divider { transition-delay: 0.7s; }
+.invitation-section.visible .invitation-greeting { transition-delay: 0.85s; }
+.invitation-section.visible .invitation-body p { transition-delay: 1.0s; }
+
+.invitation-section.visible .invitation-divider,
+.invitation-section.visible .invitation-greeting,
+.invitation-section.visible .invitation-body p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.map-wrapper {
+    opacity: 0;
+    transform: translateY(30px) scale(0.98);
+    transition: opacity 0.8s ease 0.2s, transform 0.8s ease 0.2s;
+}
+
+.map-section.visible .map-wrapper {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* ==========================================
+   Responsive
+   ========================================== */
+
+@media (max-width: 768px) {
+    .countdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .section-ornament {
+        width: 60px;
+    }
+
+    .hero-content {
+        padding: 30px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .countdown-item {
+        padding: 16px 8px;
+    }
+
+    .countdown-number {
+        font-size: 2rem;
+    }
+
+    .countdown-label {
+        font-size: 0.75rem;
+    }
+
+    .detail-card {
+        padding: 32px 20px;
+    }
+}
